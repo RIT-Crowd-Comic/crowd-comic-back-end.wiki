@@ -1,4 +1,3 @@
-# Endpoints
 
 <!-- DO NOT FORMAT THIS FILE -->
 <!-- DO NOT FORMAT THIS FILE -->
