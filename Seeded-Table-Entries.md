@@ -37,3 +37,6 @@ module.exports = {
 };
 ```
 The seed can then be run using `npx sequelize-cli db:seed --seed [seed-with-datestring]` or reverted using `npm run seed:undo --seed [seed-with-datestring]` (alternatively use the `npm run seed:all ...` scripts)
+
+## Additional Documentation
+https://sequelize.org/docs/v6/other-topics/migrations/#creating-the-first-seed
