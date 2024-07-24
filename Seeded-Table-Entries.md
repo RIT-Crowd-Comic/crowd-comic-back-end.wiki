@@ -2,6 +2,10 @@
 
 Sometimes in development, it is helpful to include sample data such as a default user, or template crowd comics. One way of doing this would be to create request handlers for populating example entries. However, this could result in smelly code, especially if you want to safely delete or modify entries. Instead, the `sequelize-cli` offers a tool for creating seeded table entries that can be safely modified.
 
+## Setup
+
+Generate a template seeder using the command  `npx sequelize-cli seed:create --name example-name`. This creates a seeder file following the exact structure of a migration script (`up()` for creating the seed, `down()` for reverting the seed).
+
 ## Examples
 ```js
 // generate a template with `npx sequelize-cli seed:create --name example-name`
