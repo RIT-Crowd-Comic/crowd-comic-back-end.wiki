@@ -4,7 +4,9 @@ Sometimes in development, it is helpful to include sample data such as a default
 
 ## Setup
 
-Generate a template seeder using the command  `npx sequelize-cli seed:create --name example-name`. This creates a seeder file following the exact structure of a migration script (`up()` for creating the seed, `down()` for reverting the seed).
+Generate a template seeder using the command  `npx sequelize-cli seed:create --name example-name`. This creates a seeder file following the exact structure of a migration script (`up()` for creating the seed, `down()` for reverting the seed). 
+
+The seed can then be run using `npx sequelize-cli db:seed --seed seed-filename` or reverted using `npm run seed:undo --seed [seed-with-datestring]` (alternatively use the `npm run seed:all ...` scripts)
 
 ## Examples
 ```js
@@ -40,7 +42,6 @@ module.exports = {
     }
 };
 ```
-The seed can then be run using `npx sequelize-cli db:seed --seed seed-filename` or reverted using `npm run seed:undo --seed [seed-with-datestring]` (alternatively use the `npm run seed:all ...` scripts)
 
 ## Additional Documentation
 https://sequelize.org/docs/v6/other-topics/migrations/#creating-the-first-seed
