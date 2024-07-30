@@ -20,3 +20,7 @@ npx sequelize-cli db:migrate:undo:all
 npx sequelize-cli db:migrate
 ```
 4. Revert `DATABASE_URL` to your local database connection string and `NODE_ENV=development`
+
+
+# Adding seeders to the live database
+Follow the exact same steps for migrations, just use the "db:seed" commands (find more commands by running `npx sequelize-cli`)
